@@ -1,4 +1,4 @@
-# PatchPilot 🛡️
+# PatchPilot
 
 **Autonomous Production Incident Triage & Code Patching War-Room**
 
